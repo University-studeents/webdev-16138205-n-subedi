@@ -1,7 +1,29 @@
-*{
-    background-color: F8FAFC;
-}
 .navbar{
-    background-color: white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffffff;
+    padding:25px 40px;
+}
 
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:1F2937;
+    font-size:16px;
+}
+
+.active{
+    color:#4F8EF7;
+    font-weight:Semibold;
 }
