@@ -111,3 +111,162 @@ body{
     color:#94A3B8;
     font-size:14px;
 }
+/* REGISTER HERO */
+
+.register-hero{
+    background: #EEF4FF;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.register-hero .hero-content h1{
+    font-size: 2.5rem;
+    color: #1F2937;
+    margin-bottom: 15px;
+}
+
+.register-hero .hero-content p{
+    color: #6B7280;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+.hero-box{
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.hero-box span{
+    font-size: 2rem;
+}
+
+.hero-box h3{
+    color: #4F8EF7;
+    margin-bottom: 5px;
+}
+
+.hero-box p{
+    color: #6B7280;
+    font-size: 0.9rem;
+}
+
+/* FORM SECTION */
+
+.register-section{
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.register-card{
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.register-card h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1F2937;
+}
+
+.register-card form{
+    display: flex;
+    flex-direction: column;
+}
+
+.register-card label{
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.register-card input,
+.register-card select,
+.register-card textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.register-card input:focus,
+.register-card select:focus,
+.register-card textarea:focus{
+    outline: none;
+    border-color: #4F8EF7;
+    box-shadow: 0 0 0 3px rgba(79,142,247,0.15);
+}
+
+.register-card textarea{
+    resize: vertical;
+}
+
+/* REGISTER BUTTON */
+
+.register-btn{
+    background: #4F8EF7;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.register-btn:hover{
+    background: #2563EB;
+    transform: translateY(-3px);
+}
+
+/* CTA SECTION */
+
+.register-cta{
+    margin: 0 8% 80px;
+    background: #4F8EF7;
+    color: white;
+    text-align: center;
+    padding: 50px 30px;
+    border-radius: 20px;
+}
+
+.register-cta h2{
+    margin-bottom: 15px;
+}
+
+.register-cta p{
+    margin-bottom: 25px;
+}
+
+.register-cta .cta-btn{
+    display: inline-block;
+    text-decoration: none;
+    background: white;
+    color: #4F8EF7;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.register-cta .cta-btn:hover{
+    transform: scale(1.05);
+}
