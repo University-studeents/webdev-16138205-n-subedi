@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#efefef;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    width:100%;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 50px;
+    background:#fff;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+}
+
+.active{
+    color:#4F8EF7;
+}
+/*FOOTER*/
+
+.footer{
+    background:#1E293B;
+    color:white;
+    padding:60px 8% 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.footer-section{
+    flex:1;
+    min-width:250px;
+}
+
+.footer-section h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.footer-section h3{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.footer-section p{
+    color:#CBD5E1;
+    line-height:1.8;
+}
+
+.footer-section ul{
+    list-style:none;
+}
+
+.footer-section ul li{
+    margin-bottom:12px;
+}
+
+.footer-section ul li a{
+    text-decoration:none;
+    color:#CBD5E1;
+
+    transition:0.3s;
+}
+
+.footer-section ul li a:hover{
+    color:#4F8EF7;
+    padding-left:5px;
+}
+
+.footer hr{
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,0.1);
+    margin:40px 0 20px;
+}
+
+.footer-bottom{
+    text-align:center;
+}
+
+.footer-bottom p{
+    color:#94A3B8;
+    font-size:14px;
+}
+
+/* EVENTS HERO */
+
+.events-hero{
+    background: #EEF4FF;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-content h1{
+    font-size: 2.5rem;
+    color: #1F2937;
+    margin-bottom: 15px;
+}
+
+.hero-content p{
+    color: #6B7280;
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+.hero-box{
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.hero-box span{
+    font-size: 2rem;
+}
+
+.hero-box h3{
+    color: #4F8EF7;
+    margin-bottom: 5px;
+}
+
+.hero-box p{
+    color: #6B7280;
+    font-size: 0.9rem;
+}
+
+/* EVENTS SECTION */
+
+.events-section{
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.events-section h2{
+    font-size: 2rem;
+    color: #1F2937;
+    margin-bottom: 10px;
+}
+
+.events-subtitle{
+    color: #6B7280;
+    margin-bottom: 50px;
+}
+
+/* GRID */
+
+.events-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 30px;
+}
+/* Search */
+
+.service-search{
+    padding:30px 8%;
+    text-align:center;
+}
+
+.service-search input{
+    width:450px;
+    max-width:100%;
+
+    padding:14px 20px;
+
+    border:none;
+    background:white;
+
+    border-radius:30px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+/* EVENT CARD */
+
+.event-card{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.event-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(79,142,247,0.2);
+}
+
+.event-type{
+    display: inline-block;
+    background: #EEF4FF;
+    color: #4F8EF7;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.event-card h3{
+    color: #1F2937;
+    margin-bottom: 15px;
+}
+
+.event-card p{
+    color: #6B7280;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.description{
+    margin: 20px 0;
+}
+
+.event-btn{
+    text-decoration: none;
+    background: #4F8EF7;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.event-btn:hover{
+    background: #2563EB;
+    transform: scale(1.05);
+}
+
+/* CTA SECTION */
+
+.event-cta{
+    margin: 80px 8%;
+    padding: 50px 30px;
+    background: #4F8EF7;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+.event-cta h2{
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.event-cta p{
+    margin-bottom: 25px;
+    opacity: 0.95;
+}
+
+.cta-btn{
+    text-decoration: none;
+    background: white;
+    color: #4F8EF7;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.cta-btn:hover{
+    transform: scale(1.05);
+}
