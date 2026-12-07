@@ -169,3 +169,153 @@ body{
     transition:0.3s;
 }
 
+/* =========================
+   EVENTS SECTION
+========================= */
+
+.events{
+    background: linear-gradient(to bottom, #F8FAFC, #EEF4FF);
+    padding: 90px 8%;
+    text-align: center;
+}
+
+/* Heading */
+
+.events-header h2{
+    font-size: 42px;
+    font-weight: 700;
+    color: #1F2937;
+    margin-bottom: 12px;
+}
+
+.events-header p{
+    font-size: 18px;
+    color: #6B7280;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+
+/* Cards Container */
+
+.event-cards{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+
+.event-card{
+    width: 280px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+
+    transition: all 0.35s ease;
+    cursor: pointer;
+
+    animation: fadeUp 0.8s ease;
+}
+
+.event-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(79,142,247,0.25);
+}
+
+/* Card Top */
+
+.event-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.event-top h3{
+    font-size: 28px;
+    color: #1F2937;
+    line-height: 1.1;
+
+    transition: color 0.3s ease;
+}
+
+.event-card:hover h3{
+    color: #4F8EF7;
+}
+
+/* Event Tags */
+
+.event-tag{
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.event-card:hover .event-tag{
+    transform: scale(1.08);
+}
+
+.workshop{
+    background: #EAF2FF;
+    color: #4F8EF7;
+}
+
+.family{
+    background: #E9F9EB;
+    color: #4F8EF7;
+}
+
+.community{
+    background: #FAF0E7;
+    color: #4F8EF7;
+}
+
+/* Event Information */
+
+.event-info{
+    margin: 35px 0;
+}
+
+.event-info p{
+    color: #6B7280;
+    margin: 8px 0;
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+.event-card:hover .event-info p{
+    color: #4B5563;
+}
+
+/* Register Button */
+
+.event-btn{
+    display: block;
+    width: 120px;
+    margin-left: auto;
+
+    text-align: center;
+    text-decoration: none;
+
+    padding: 12px 0;
+    border-radius: 30px;
+
+    background: #4F8EF7;
+    color: #ffffff;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.event-btn:hover{
+    background: #2563EB;
+    transform: scale(1.06);
+}
+
+/* Animation */
+
