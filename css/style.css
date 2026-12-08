@@ -124,14 +124,14 @@ body{
 }
 
 .support-card{
-    width:180px;
-    height:120px;
+    width:230px;
+    height:230px;
 
     background:#ffffff;
 
     border-radius:12px;
 
-    padding:20px;
+    padding: 30px 20px;
 
     box-shadow:0 8px 20px rgba(0,0,0,0.15);
 
@@ -141,6 +141,10 @@ body{
     align-items:center;
 
     text-align:center;
+}
+.support-icon{
+    font-size: 4rem;
+    margin-bottom: 20px;
 }
 
 .support-card h3{
@@ -169,9 +173,7 @@ body{
     transition:0.3s;
 }
 
-/* =========================
-   EVENTS SECTION
-========================= */
+/* EVENTS SECTION */
 
 .events{
     background: linear-gradient(to bottom, #F8FAFC, #EEF4FF);
