@@ -38,8 +38,9 @@ body{
     font-size:14px;
 }
 
-.active{
-    color:#4F8EF7;
+.nav-links .active{
+    color: #4F8EF7;
+    font-weight: 600;
 }
 /*FOOTER*/
 
