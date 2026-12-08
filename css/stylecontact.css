@@ -38,8 +38,9 @@ body{
     font-size:14px;
 }
 
-.active{
-    color:#4F8EF7;
+.nav-links .active{
+    color: #4F8EF7;
+    font-weight: 600;
 }
 /*FOOTER*/
 
@@ -110,4 +111,147 @@ body{
 .footer-bottom p{
     color:#94A3B8;
     font-size:14px;
+}
+/* CONTACT HERO */
+
+.contact-hero{
+    background:#EEF4FF;
+    padding:80px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.info-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+
+.contact-form-section{
+    padding:20px 8% 60px;
+    display:flex;
+    justify-content:center;
+}
+
+.contact-form-card{
+    background:white;
+    max-width:700px;
+    width:100%;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.contact-form-card h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.contact-form-card form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form-card input,
+.contact-form-card textarea{
+    padding:12px;
+    margin-bottom:18px;
+    border:1px solid #D1D5DB;
+    border-radius:10px;
+}
+
+.send-btn{
+    background:#4F8EF7;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.send-btn:hover{
+    background:#2563EB;
+}
+
+/* MAP */
+
+.location-section{
+    padding:0 8% 60px;
+    text-align:center;
+}
+
+.map-image{
+    width:100%;
+    max-width:900px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* FAQ */
+
+.faq-section{
+    padding:0 8% 60px;
+}
+
+.faq-section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.faq-item{
+    margin-bottom:15px;
+}
+
+.faq-item details{
+    background:white;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.faq-item summary{
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* SUPPORT CTA */
+
+.support-cta{
+    margin:0 8% 80px;
+    background:#4F8EF7;
+    color:white;
+    text-align:center;
+    padding:50px 30px;
+    border-radius:20px;
+}
+
+.support-cta p{
+    margin:20px 0;
+}
+
+.support-cta .cta-btn{
+    background:white;
+    color:#4F8EF7;
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:30px;
+    font-weight:600;
+    display:inline-block;
 }
